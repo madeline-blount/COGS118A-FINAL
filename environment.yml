@@ -1,0 +1,18 @@
+name: cogs118a-final
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - numpy
+  - pandas
+  - scikit-learn
+  - xgboost=1.7.6
+  - tqdm
+  - matplotlib
+  - seaborn
+  - scikit-optimize
+  - optuna
+  - pip
+  - pip:
+      - tensorflow-macos==2.15.0
+      - tensorflow-metal
